@@ -46,7 +46,7 @@ name: Quote live (The Odds API)
 
 on:
   schedule:
-    - cron: '17 8 * * *'
+    - cron: '19 8 * * *'
     # Secondo tentativo (2026-10-10): se il cron delle 08:17 non parte, questo
     # recupera il giro. Con il file fresco la guardia esce 0: 0 crediti.
     - cron: '47 10 * * *'
